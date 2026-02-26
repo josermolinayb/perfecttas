@@ -1,0 +1,16 @@
+{
+  "name": "Agenda Perfecttas",
+  "short_name": "Perfecttas",
+  "description": "Gestión de turnos y estética.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "logoperfecttas.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png"
+    }
+  ]
+}
